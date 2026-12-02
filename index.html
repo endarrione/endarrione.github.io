@@ -1,0 +1,1545 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>b站大片真人版_真人影视化改编_UP主自制短片</title>
+<meta name="description" content="b站大片真人版聚焦站内真人影视化改编与UP主自制短片，收录真人版短片条目、系列更新、创作团队访谈、题材分类与观看顺序建议，适合想找高质量真人化作品的观众与创作者查阅。">
+<meta name="keywords" content="真人影视化改编,UP主自制短片,真人版短片,影视化创作,短片系列更新">
+<style>
+:root{
+  --bg:#0e0f14;
+  --bg-soft:#151720;
+  --panel:#1a1d28;
+  --panel-2:#20242f;
+  --line:#2c3040;
+  --text:#eef0f6;
+  --text-2:#b6bccd;
+  --text-3:#858ca0;
+  --pink:#fb7299;
+  --pink-soft:#ff9db8;
+  --blue:#4cc3ff;
+  --gold:#ffc94d;
+  --green:#57d9a3;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --gap:22px;
+  --container:1320px;
+  --sticky-h:104px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(251,114,153,.13), transparent 60%),
+    radial-gradient(900px 500px at 0% 10%, rgba(76,195,255,.10), transparent 55%),
+    var(--bg);
+  color:var(--text);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:15px;
+  line-height:1.72;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+h1,h2,h3,h4{line-height:1.3;margin:0}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+
+/* ============ 吸顶区 ============ */
+.sticky-wrap{position:sticky;top:0;z-index:60}
+.announce{
+  background:linear-gradient(90deg,#2a1020,#1d1424 45%,#101a26);
+  border-bottom:1px solid var(--line);
+  font-size:13px;
+  color:var(--text-2);
+}
+.announce-inner{
+  max-width:var(--container);margin:0 auto;padding:7px 22px;
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+}
+.announce .dot{
+  width:7px;height:7px;border-radius:50%;background:var(--pink);
+  box-shadow:0 0 0 0 rgba(251,114,153,.6);animation:pulse 2.4s infinite;flex:none;
+}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(251,114,153,.55)}70%{box-shadow:0 0 0 8px rgba(251,114,153,0)}100%{box-shadow:0 0 0 0 rgba(251,114,153,0)}}
+.announce strong{color:var(--pink-soft);font-weight:600}
+.announce .sep{color:var(--text-3)}
+.announce a{margin-left:auto;color:var(--blue);font-size:12.5px;white-space:nowrap}
+.announce a:hover{text-decoration:underline}
+
+.site-header{
+  background:rgba(14,15,20,.92);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--container);margin:0 auto;padding:10px 22px;
+  display:flex;align-items:center;gap:20px;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand-mark{
+  width:40px;height:40px;border-radius:11px;flex:none;
+  background:linear-gradient(140deg,var(--pink),#c14bff 60%,var(--blue));
+  display:grid;place-items:center;box-shadow:0 6px 18px rgba(251,114,153,.32);
+}
+.brand-mark svg{width:24px;height:24px}
+.brand-text{font-size:17px;font-weight:700;letter-spacing:.4px;white-space:nowrap}
+.brand-sub{font-size:11px;color:var(--text-3);letter-spacing:1.6px;text-transform:uppercase;display:block;margin-top:-3px;font-weight:500}
+
+.main-nav{display:flex;gap:4px;flex-wrap:wrap;flex:1;min-width:0}
+.main-nav a{
+  font-size:13.5px;color:var(--text-2);padding:6px 11px;border-radius:8px;
+  transition:.18s;white-space:nowrap;
+}
+.main-nav a:hover{color:var(--text);background:var(--panel-2)}
+.header-actions{display:flex;align-items:center;gap:9px;flex:none}
+.search-box{display:flex;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:5px 9px;gap:6px}
+.search-box input{
+  background:none;border:none;color:var(--text);width:132px;font-size:13px;outline:none;
+}
+.search-box input::placeholder{color:var(--text-3)}
+.search-box svg{width:15px;height:15px;color:var(--text-3);flex:none}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;
+  padding:8px 15px;border-radius:9px;transition:.18s;white-space:nowrap;
+}
+.btn-primary{background:var(--pink);color:#180810}
+.btn-primary:hover{background:var(--pink-soft)}
+.btn-ghost{border:1px solid var(--line);color:var(--text-2)}
+.btn-ghost:hover{border-color:var(--pink);color:var(--text)}
+.nav-toggle{display:none}
+
+/* ============ 布局 ============ */
+.container{max-width:var(--container);margin:0 auto;padding:0 22px}
+.layout{
+  display:grid;
+  grid-template-columns:186px minmax(0,1fr) 250px;
+  gap:var(--gap);
+  align-items:start;
+  padding:26px 0 10px;
+}
+section[id],div[id]{scroll-margin-top:calc(var(--sticky-h) + 14px)}
+
+/* ============ 侧栏 ============ */
+.side-panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:15px;position:sticky;top:calc(var(--sticky-h) + 16px);
+}
+.side-title{
+  font-size:12px;letter-spacing:2px;color:var(--text-3);font-weight:600;
+  margin-bottom:11px;display:flex;align-items:center;gap:7px;
+}
+.side-title::before{content:"";width:3px;height:12px;border-radius:2px;background:var(--pink)}
+.channel-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:6px;
+  padding:7px 9px;border-radius:8px;font-size:13.5px;color:var(--text-2);transition:.16s;
+}
+.channel-list a:hover{background:var(--panel-2);color:var(--text)}
+.channel-list .num{font-size:11px;color:var(--text-3);font-variant-numeric:tabular-nums}
+.channel-list a:hover .num{color:var(--pink)}
+
+.rank-item{display:flex;gap:9px;padding:8px 0;border-bottom:1px dashed rgba(44,48,64,.9);font-size:13px}
+.rank-item:last-child{border-bottom:none}
+.rank-no{
+  flex:none;width:19px;height:19px;border-radius:6px;background:var(--panel-2);
+  display:grid;place-items:center;font-size:11px;font-weight:700;color:var(--text-3);margin-top:3px;
+}
+.rank-item:nth-child(1) .rank-no{background:linear-gradient(140deg,var(--pink),#c14bff);color:#fff}
+.rank-item:nth-child(2) .rank-no{background:#3a3f55;color:var(--gold)}
+.rank-item:nth-child(3) .rank-no{background:#33384b;color:var(--blue)}
+.rank-body{min-width:0}
+.rank-name{display:block;color:var(--text);font-weight:600;font-size:13px;line-height:1.45}
+.rank-meta{font-size:11.5px;color:var(--text-3)}
+
+.mini-note{font-size:12px;color:var(--text-3);line-height:1.65;padding-top:11px;border-top:1px solid var(--line);margin-top:11px}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;border-radius:20px;overflow:hidden;
+  background:
+    radial-gradient(700px 320px at 88% 0%, rgba(251,114,153,.24), transparent 62%),
+    radial-gradient(560px 300px at 4% 100%, rgba(76,195,255,.18), transparent 60%),
+    linear-gradient(160deg,#191b26,#12141c 70%);
+  border:1px solid var(--line);
+  padding:34px 32px 30px;
+  margin-bottom:var(--gap);
+}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 296px;gap:30px;align-items:center}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:1.4px;
+  color:var(--pink-soft);border:1px solid rgba(251,114,153,.4);border-radius:99px;
+  padding:4px 12px;margin-bottom:14px;background:rgba(251,114,153,.08);
+}
+h1{font-size:clamp(26px,3.4vw,40px);font-weight:800;letter-spacing:.5px;margin-bottom:13px}
+h1 .hl{
+  background:linear-gradient(100deg,var(--pink),#c98cff 60%,var(--blue));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-desc{color:var(--text-2);font-size:14.5px;max-width:56ch;line-height:1.8}
+.hero-desc b{color:var(--text);font-weight:600}
+.hero-actions{display:flex;gap:11px;margin-top:22px;flex-wrap:wrap}
+.hero-stats{display:flex;gap:26px;margin-top:24px;flex-wrap:wrap}
+.hero-stat-num{font-size:21px;font-weight:800;color:var(--text);font-variant-numeric:tabular-nums}
+.hero-stat-num span{font-size:12px;color:var(--text-3);font-weight:500;margin-left:3px}
+.hero-stat-label{font-size:11.5px;color:var(--text-3);letter-spacing:.5px}
+
+.hero-visual{position:relative;aspect-ratio:1/1;display:grid;place-items:center}
+.hero-visual svg{width:100%;height:auto;filter:drop-shadow(0 14px 34px rgba(0,0,0,.5))}
+.hero-badge{
+  position:absolute;right:-4px;bottom:6px;background:rgba(20,22,30,.9);
+  border:1px solid var(--line);border-radius:12px;padding:9px 13px;font-size:11.5px;
+  color:var(--text-2);line-height:1.5;backdrop-filter:blur(6px);
+}
+.hero-badge b{display:block;color:var(--pink-soft);font-size:13px;margin-bottom:2px}
+
+/* ============ 通用板块 ============ */
+.block{margin-bottom:38px}
+.block-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:16px;flex-wrap:wrap}
+.block-title{font-size:19px;font-weight:700;display:flex;align-items:center;gap:10px;letter-spacing:.3px}
+.block-title::before{content:"";width:4px;height:18px;border-radius:2px;background:linear-gradient(180deg,var(--pink),var(--blue))}
+.block-sub{font-size:12.5px;color:var(--text-3);margin-top:5px;font-weight:400}
+.block-link{font-size:12.5px;color:var(--blue);white-space:nowrap}
+.block-link:hover{text-decoration:underline}
+
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.2s;height:100%;
+}
+.card:hover{border-color:rgba(251,114,153,.5);transform:translateY(-2px)}
+.card-thumb{position:relative;background:var(--panel-2)}
+.card-thumb img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.card-tag{
+  position:absolute;left:9px;top:9px;font-size:11px;font-weight:600;
+  background:rgba(14,15,20,.82);border:1px solid rgba(251,114,153,.45);
+  color:var(--pink-soft);padding:2px 8px;border-radius:6px;backdrop-filter:blur(4px);
+}
+.card-hot{
+  position:absolute;right:9px;top:9px;font-size:11px;color:var(--gold);
+  background:rgba(14,15,20,.82);padding:2px 7px;border-radius:6px;font-weight:600;
+}
+.card-body{padding:12px 13px 14px}
+.card-name{font-size:14.5px;font-weight:700;line-height:1.45;margin-bottom:7px}
+.card-desc{font-size:12.5px;color:var(--text-2);line-height:1.68;margin-bottom:10px}
+.tag-row{display:flex;gap:5px;flex-wrap:wrap}
+.tag{
+  font-size:11px;color:var(--text-3);border:1px solid var(--line);
+  border-radius:5px;padding:1px 7px;line-height:1.6;
+}
+.card-foot{
+  display:flex;justify-content:space-between;align-items:center;margin-top:11px;
+  padding-top:9px;border-top:1px dashed var(--line);font-size:11.5px;color:var(--text-3);
+}
+.score{color:var(--gold);font-weight:700;font-variant-numeric:tabular-nums}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+
+/* 概览 */
+.overview{
+  background:linear-gradient(160deg,var(--panel),#171a23);
+  border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;
+  font-size:14px;color:var(--text-2);line-height:1.85;
+}
+.overview p+p{margin-top:13px}
+.overview b{color:var(--text);font-weight:600}
+.ov-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.ov-item{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:var(--radius-sm);padding:12px 13px}
+.ov-item h4{font-size:13px;color:var(--pink-soft);margin-bottom:5px;font-weight:700}
+.ov-item p{font-size:12.5px;color:var(--text-3);line-height:1.7}
+
+/* 更新动态 */
+.update-list{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.update-item{
+  display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;
+  padding:12px 16px;border-bottom:1px solid rgba(44,48,64,.6);align-items:center;transition:.16s;
+}
+.update-item:last-child{border-bottom:none}
+.update-item:hover{background:var(--panel-2)}
+.update-time{font-size:11.5px;color:var(--text-3);font-variant-numeric:tabular-nums;line-height:1.5}
+.update-main{min-width:0}
+.update-name{font-size:13.5px;font-weight:600;color:var(--text);margin-bottom:2px}
+.update-name em{font-style:normal;color:var(--pink-soft);font-size:11.5px;margin-left:6px;font-weight:500}
+.update-sum{font-size:12.5px;color:var(--text-3);line-height:1.6}
+.update-type{font-size:11px;color:var(--blue);border:1px solid rgba(76,195,255,.35);border-radius:5px;padding:1px 8px;white-space:nowrap}
+
+/* 分类 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.cat-item{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:13px 14px;transition:.18s;display:block;
+}
+.cat-item:hover{border-color:var(--pink);background:var(--panel-2)}
+.cat-item h4{font-size:13.5px;font-weight:700;margin-bottom:4px}
+.cat-item p{font-size:11.5px;color:var(--text-3);line-height:1.6}
+.cat-count{font-size:11px;color:var(--pink-soft);margin-top:6px;display:block}
+
+/* 深度解析 */
+.article{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 28px;font-size:14px;color:var(--text-2);line-height:1.9;
+}
+.article h3{font-size:16px;color:var(--text);margin:24px 0 10px;font-weight:700;padding-left:11px;border-left:3px solid var(--pink)}
+.article h3:first-child{margin-top:0}
+.article p+p{margin-top:11px}
+.article b{color:var(--text);font-weight:600}
+.article ul{margin:10px 0 4px;padding-left:2px}
+.article ul li{position:relative;padding-left:17px;margin-bottom:7px;font-size:13.5px}
+.article ul li::before{content:"";position:absolute;left:2px;top:11px;width:5px;height:5px;border-radius:50%;background:var(--pink)}
+.article ol{margin:10px 0 4px;counter-reset:step}
+.article ol li{position:relative;padding-left:26px;margin-bottom:9px;font-size:13.5px;counter-increment:step}
+.article ol li::before{
+  content:counter(step);position:absolute;left:0;top:4px;width:18px;height:18px;border-radius:5px;
+  background:rgba(251,114,153,.15);color:var(--pink-soft);font-size:11px;font-weight:700;
+  display:grid;place-items:center;
+}
+.article .quote{
+  margin:16px 0;padding:13px 16px;border-left:3px solid var(--blue);
+  background:rgba(76,195,255,.07);border-radius:0 var(--radius-sm) var(--radius-sm) 0;
+  font-size:13.5px;color:var(--text-2);
+}
+
+/* 指南 */
+.guide-row{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;
+}
+.guide-card{
+  background:linear-gradient(170deg,var(--panel),#161922);
+  border:1px solid var(--line);border-radius:var(--radius);padding:18px;
+  position:relative;overflow:hidden;
+}
+.guide-card::after{
+  content:attr(data-step);position:absolute;right:10px;bottom:-10px;
+  font-size:56px;font-weight:900;color:rgba(251,114,153,.07);line-height:1;
+}
+.guide-card h4{font-size:14px;font-weight:700;margin-bottom:8px;color:var(--text)}
+.guide-card p{font-size:12.5px;color:var(--text-3);line-height:1.75}
+
+/* FAQ */
+.faq{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq details{border-bottom:1px solid rgba(44,48,64,.7)}
+.faq details:last-child{border-bottom:none}
+.faq summary{
+  cursor:pointer;list-style:none;padding:14px 18px;font-size:13.5px;font-weight:600;
+  color:var(--text);display:flex;align-items:center;gap:10px;transition:.16s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"+";flex:none;width:18px;height:18px;border-radius:5px;background:var(--panel-2);
+  color:var(--pink-soft);display:grid;place-items:center;font-size:14px;font-weight:600;transition:.2s;
+}
+.faq details[open] summary::before{content:"−";background:rgba(251,114,153,.18)}
+.faq summary:hover{background:var(--panel-2)}
+.faq .ans{padding:0 18px 15px 46px;font-size:13px;color:var(--text-2);line-height:1.8}
+
+/* 评论 */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.comment{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:12px 14px;font-size:12.5px;color:var(--text-2);line-height:1.7;
+}
+.comment-head{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.avatar{
+  width:24px;height:24px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:11px;font-weight:700;color:#12070c;
+}
+.comment-nick{font-size:12.5px;font-weight:600;color:var(--text)}
+.comment-time{margin-left:auto;font-size:11px;color:var(--text-3);white-space:nowrap}
+.comment em{font-style:normal;color:var(--pink-soft)}
+
+/* 资讯 */
+.news-item{
+  display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.18s;
+}
+.news-item:hover{border-color:rgba(76,195,255,.45)}
+.news-item img{width:132px;height:100%;min-height:96px;object-fit:cover}
+.news-body{padding:12px 15px 12px 0}
+.news-title{font-size:13.5px;font-weight:700;margin-bottom:5px;line-height:1.5}
+.news-date{font-size:11px;color:var(--text-3);margin-bottom:5px}
+.news-sum{font-size:12px;color:var(--text-3);line-height:1.65}
+
+/* 相关推荐 标签索引 */
+.reco-tags{display:flex;flex-wrap:wrap;gap:8px}
+.reco-tag{
+  display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--text-2);
+  background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:6px 14px;transition:.16s;
+}
+.reco-tag:hover{border-color:var(--pink);color:var(--text);background:var(--panel-2)}
+.reco-tag span{font-size:11px;color:var(--text-3)}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:22px}
+.timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--pink),var(--blue),transparent)}
+.tl-item{position:relative;padding-bottom:16px}
+.tl-item::before{
+  content:"";position:absolute;left:-22px;top:6px;width:10px;height:10px;border-radius:50%;
+  background:var(--bg);border:2px solid var(--pink);
+}
+.tl-item:last-child{padding-bottom:0}
+.tl-date{font-size:11.5px;color:var(--pink-soft);font-weight:600;margin-bottom:2px}
+.tl-name{font-size:13.5px;font-weight:600;margin-bottom:3px}
+.tl-desc{font-size:12.5px;color:var(--text-3);line-height:1.65}
+
+/* 可信分层 */
+.layer-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.layer{
+  border-radius:var(--radius-sm);padding:14px 15px;border:1px solid var(--line);
+  background:var(--panel);
+}
+.layer-a{border-color:rgba(87,217,163,.42);background:linear-gradient(170deg,rgba(87,217,163,.09),var(--panel))}
+.layer-b{border-color:rgba(255,201,77,.38);background:linear-gradient(170deg,rgba(255,201,77,.08),var(--panel))}
+.layer-c{border-color:rgba(76,195,255,.34);background:linear-gradient(170deg,rgba(76,195,255,.07),var(--panel))}
+.layer h4{font-size:13px;font-weight:700;margin-bottom:5px}
+.layer p{font-size:12px;color:var(--text-3);line-height:1.7}
+
+/* 空结果 */
+.empty{
+  display:none;background:var(--panel);border:1px dashed var(--line);border-radius:var(--radius);
+  padding:26px;text-align:center;font-size:13px;color:var(--text-3);margin-bottom:var(--gap);
+}
+.empty b{color:var(--pink-soft)}
+
+/* 页尾 */
+.site-footer{border-top:1px solid var(--line);background:#0a0b10;margin-top:26px}
+.footer-inner{max-width:var(--container);margin:0 auto;padding:36px 22px 24px}
+.footer-top{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:30px;padding-bottom:26px;border-bottom:1px solid var(--line)}
+.footer-brand{display:flex;align-items:center;gap:11px;margin-bottom:12px}
+.footer-desc{font-size:12.5px;color:var(--text-3);line-height:1.75;max-width:34ch}
+.footer-col h4{font-size:12.5px;color:var(--text);margin-bottom:10px;letter-spacing:.5px}
+.footer-col a{display:block;font-size:12.5px;color:var(--text-3);padding:3px 0;transition:.16s}
+.footer-col a:hover{color:var(--pink-soft)}
+.footer-bottom{padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:11.5px;color:var(--text-3);line-height:1.8}
+
+/* 筛选状态 */
+.filter-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.filter-chip{
+  font-size:12px;color:var(--text-2);border:1px solid var(--line);border-radius:99px;
+  padding:5px 13px;transition:.16s;
+}
+.filter-chip:hover{border-color:var(--pink-soft);color:var(--text)}
+.filter-chip.active{background:var(--pink);border-color:var(--pink);color:#180810;font-weight:600}
+
+@media (max-width:1180px){
+  .layout{grid-template-columns:172px minmax(0,1fr);}
+  .side-right{display:none}
+  .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:1024px){
+  :root{--sticky-h:98px}
+  .layout{grid-template-columns:minmax(0,1fr);}
+  .side-left{position:static;margin-bottom:6px}
+  .channel-list{display:flex;flex-wrap:wrap;gap:5px}
+  .channel-list a{flex:none;background:var(--panel-2)}
+  .channel-list .num{display:none}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{max-width:280px;margin:0 auto}
+  .main-nav{display:none}
+  .main-nav.open{display:flex;position:absolute;left:0;right:0;top:100%;background:var(--bg-soft);border-bottom:1px solid var(--line);padding:10px 16px;flex-direction:column;gap:2px}
+  .nav-toggle{display:inline-flex;flex-direction:column;justify-content:center;gap:4px;width:36px;height:34px;border:1px solid var(--line);border-radius:8px;align-items:center}
+  .nav-toggle span{width:16px;height:2px;background:var(--text-2);border-radius:2px}
+  .header-inner{position:relative}
+  .search-box input{width:100px}
+  .footer-top{grid-template-columns:1fr 1fr}
+  .guide-row{grid-template-columns:1fr}
+  .layer-grid{grid-template-columns:1fr}
+}
+@media (max-width:740px){
+  :root{--sticky-h:96px;--gap:16px}
+  .container{padding:0 15px}
+  .header-inner{padding:9px 15px;gap:12px}
+  .announce-inner{padding:6px 15px;font-size:12px;gap:8px}
+  .announce a{margin-left:0}
+  .search-box{display:none}
+  .hero{padding:24px 18px}
+  .ov-grid,.grid-3,.grid-2,.cat-grid,.comment-grid{grid-template-columns:1fr}
+  .article{padding:20px 17px}
+  .update-item{grid-template-columns:52px minmax(0,1fr);gap:10px}
+  .update-type{display:none}
+  .news-item{grid-template-columns:96px minmax(0,1fr)}
+  .news-item img{width:96px}
+  .news-body{padding:11px 12px 11px 0}
+  .footer-top{grid-template-columns:1fr}
+  .hero-stats{gap:18px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-wrap">
+  <div class="announce" role="region" aria-label="站内更新公告">
+    <div class="announce-inner">
+      <span class="dot" aria-hidden="true"></span>
+      <span><strong>本周新增 14 条真人版短片条目</strong>，含《山河故人·少年篇》上下集与《长夜将明》第 3 集</span>
+      <span class="sep">|</span>
+      <span>11 月 24 日「真人化改编创作营」第 6 期开放报名</span>
+      <a href="/#updates">查看全部更新 →</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/#top" aria-label="b站大片真人版 首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#1a0a12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2.5" y="5" width="19" height="14" rx="3.4"/>
+            <path d="M2.8 9.4h18.4"/>
+            <path d="M7.6 5.4 10 2.6M16.4 5.4 14 2.6"/>
+            <circle cx="8" cy="14.4" r="2" fill="#1a0a12" stroke="none"/>
+            <circle cx="16" cy="14.4" r="2" fill="#1a0a12" stroke="none"/>
+          </svg>
+        </span>
+        <span>
+          <span class="brand-text">b站大片真人版</span>
+          <span class="brand-sub">Real-Action Studio</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="/#overview">领域概览</a>
+        <a href="/#picks">精选短片</a>
+        <a href="/#updates">更新动态</a>
+        <a href="/#categories">题材分类</a>
+        <a href="/#deep">深度解析</a>
+        <a href="/#guide">观看指南</a>
+        <a href="/#faq">常见问题</a>
+        <a href="/#comments">观众评论</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+          <input id="siteSearch" type="search" placeholder="搜短片名 / 题材" aria-label="站内搜索短片条目" autocomplete="off">
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+<div class="container">
+  <div class="layout">
+
+    <!-- 左频道栏 -->
+    <aside class="side-left" aria-label="频道索引">
+      <div class="side-panel">
+        <div class="side-title">频道索引</div>
+        <nav class="channel-list" aria-label="内容频道">
+          <a href="/#picks">剧情短片 <span class="num">86</span></a>
+          <a href="/#picks">古装实拍 <span class="num">54</span></a>
+          <a href="/#picks">悬疑探案 <span class="num">61</span></a>
+          <a href="/#picks">都市情感 <span class="num">73</span></a>
+          <a href="/#picks">科幻设定 <span class="num">38</span></a>
+          <a href="/#categories">动画改编 <span class="num">47</span></a>
+          <a href="/#categories">游戏影视化 <span class="num">29</span></a>
+          <a href="/#categories">翻拍对照 <span class="num">33</span></a>
+          <a href="/#deep">幕后制作 <span class="num">42</span></a>
+          <a href="/#comments">演员与选角 <span class="num">25</span></a>
+          <a href="/#guide">新手入门 <span class="num">18</span></a>
+          <a href="/#updates">新片速递 <span class="num">96</span></a>
+        </nav>
+        <p class="mini-note">频道按题材与制作方向划分，条目支持搜索关键词定位。</p>
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <div class="main-col">
+
+      <!-- 首屏 -->
+      <section class="hero" id="hero" aria-labelledby="pageTitle">
+        <div class="hero-grid">
+          <div>
+            <span class="hero-eyebrow">真人影视化 · 站内原创短片档案</span>
+            <h1 id="pageTitle">b站大片真人版</h1>
+            <p class="hero-desc">
+              把动画、游戏与网络文学搬进真实场景：这里是<b>真人版短片</b>的条目库与创作观察站。
+              收录站内 UP 主自制的<b>真人影视化改编</b>作品，按题材、制作规格与更新节奏归档，
+              同时整理选角思路、动作设计与翻拍对照的讨论。想找一部能连看三集的高完成度短片，
+              或想弄清某部作品为何值得投入两小时，都可以从条目页开始。
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="/#picks">浏览精选 12 部
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+              </a>
+              <a class="btn btn-ghost" href="/#guide">观看顺序指南</a>
+            </div>
+            <div class="hero-stats">
+              <div>
+                <div class="hero-stat-num">412<span>部</span></div>
+                <div class="hero-stat-label">在档真人短片</div>
+              </div>
+              <div>
+                <div class="hero-stat-num">68<span>个</span></div>
+                <div class="hero-stat-label">活跃创作团队</div>
+              </div>
+              <div>
+                <div class="hero-stat-num">14<span>条</span></div>
+                <div class="hero-stat-label">本周新增条目</div>
+              </div>
+              <div>
+                <div class="hero-stat-num">9.2<span>分</span></div>
+                <div class="hero-stat-label">本月最高口碑</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <svg viewBox="0 0 300 300" role="presentation">
+              <defs>
+                <linearGradient id="gA" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#fb7299"/><stop offset="1" stop-color="#c14bff"/>
+                </linearGradient>
+                <linearGradient id="gB" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#4cc3ff"/><stop offset="1" stop-color="#57d9a3"/>
+                </linearGradient>
+              </defs>
+              <circle cx="150" cy="150" r="122" fill="none" stroke="url(#gA)" stroke-width="1.4" opacity=".55"/>
+              <circle cx="150" cy="150" r="98" fill="none" stroke="url(#gB)" stroke-width="1" opacity=".4" stroke-dasharray="4 7"/>
+              <rect x="52" y="86" width="196" height="128" rx="18" fill="#151822" stroke="#333850" stroke-width="1.6"/>
+              <rect x="52" y="86" width="196" height="26" rx="18" fill="#20242f"/>
+              <rect x="52" y="100" width="196" height="12" fill="#20242f"/>
+              <circle cx="70" cy="99" r="4" fill="#fb7299"/>
+              <circle cx="84" cy="99" r="4" fill="#ffc94d"/>
+              <circle cx="98" cy="99" r="4" fill="#57d9a3"/>
+              <path d="M126 132 L126 178 L170 155 Z" fill="url(#gA)"/>
+              <rect x="74" y="192" width="60" height="7" rx="3.5" fill="#333850"/>
+              <rect x="74" y="192" width="38" height="7" rx="3.5" fill="#4cc3ff"/>
+              <rect x="196" y="118" width="34" height="34" rx="8" fill="none" stroke="#fb7299" stroke-width="1.6" opacity=".7"/>
+              <path d="M205 135 h16 M213 127 v16" stroke="#fb7299" stroke-width="1.6" stroke-linecap="round" opacity=".85"/>
+              <circle cx="238" cy="76" r="15" fill="url(#gB)" opacity=".85"/>
+              <path d="M232 76 l4.5 4.5 8-8.5" stroke="#0e0f14" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="64" cy="220" r="9" fill="none" stroke="#ffc94d" stroke-width="1.6" opacity=".8"/>
+              <path d="M52 250 h196" stroke="#2c3040" stroke-width="1.4" stroke-dasharray="3 6"/>
+            </svg>
+            <div class="hero-badge">
+              <b>本月口碑第一</b>
+              《长夜将明》第 2 集 · 9.2 分
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 搜索结果提示 -->
+      <div class="empty" id="emptyState" role="status" aria-live="polite">
+        没有找到与「<b id="emptyTerm"></b>」匹配的真人版短片条目。<br>
+        可尝试搜索「古装」「悬疑」「动画改编」等题材词，或清空搜索框查看全部 12 部精选。
+      </div>
+
+      <!-- 1. 领域概览 -->
+      <section class="block" id="overview" aria-labelledby="h-overview">
+        <div class="block-head">
+          <div>
+            <h2 class="block-title" id="h-overview">真人版短片都在拍什么</h2>
+            <p class="block-sub">从题材来源、制作规格到播出节奏，这个领域当前的分层</p>
+          </div>
+        </div>
+        <div class="overview">
+          <p>
+            <b>b站大片真人版</b>这一品类，指向的是站内创作者用真人演员、实景或搭景拍摄的影视化短片。
+            它既不是传统长剧，也不是简单的 Cos 短视频，而是按分镜、场记、后期调色流程完成的中短篇幅作品，
+            常见时长在 8 至 25 分钟之间，部分系列会以 3 至 6 集连成一个完整故事。
+          </p>
+          <p>
+            按来源划分，目前最活跃的四条线是：<b>动画真人化</b>（把番剧名场面重新调度）、
+            <b>游戏影视化</b>（把过场动画与战斗场面改成实拍）、
+            <b>网络文学短剧化</b>（取原著高光章节改写）、
+            <b>原创剧本短片</b>（不依赖已有 IP，靠设定与表演取胜）。
+            这四类在选角、动作设计和预算结构上差别明显，也直接决定了成片气质。
+          </p>
+          <p>
+            值得关注的是制作规格的抬升。2026 年下半年起，多支团队开始使用稳定器与电影级镜头组，
+            部分作品加入了夜戏灯光与雨戏实拍，<b>动作设计</b>也从摆拍式对打转向连续长镜头。
+            与此同时，翻拍对照成为观众的主要讨论方式——同一段原作，不同团队会给出完全不同的调度答案。
+          </p>
+          <div class="ov-grid">
+            <div class="ov-item">
+              <h4>动画真人化</h4>
+              <p>难点在还原名场面的同时避免廉价感，选角与服装质感是首要判断点。</p>
+            </div>
+            <div class="ov-item">
+              <h4>游戏影视化</h4>
+              <p>依赖动作设计与镜头语言，战斗段落能否连贯决定成片上限。</p>
+            </div>
+            <div class="ov-item">
+              <h4>原创短片</h4>
+              <p>无 IP 加持，靠剧本完成度与表演张力吸引观众，口碑波动更大。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. 精选内容 -->
+      <section class="block" id="picks" aria-labelledby="h-picks">
+        <div class="block-head">
+          <div>
+            <h2 class="block-title" id="h-picks">精选真人版短片</h2>
+            <p class="block-sub">12 部在档作品，按题材与完成度筛选</p>
+          </div>
+          <a class="block-link" href="/#updates">按更新时间查看 →</a>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="按题材筛选精选短片">
+          <button class="filter-chip active" data-filter="all">全部</button>
+          <button class="filter-chip" data-filter="古装">古装</button>
+          <button class="filter-chip" data-filter="悬疑">悬疑</button>
+          <button class="filter-chip" data-filter="都市">都市</button>
+          <button class="filter-chip" data-filter="科幻">科幻</button>
+          <button class="filter-chip" data-filter="游戏">游戏影视化</button>
+          <button class="filter-chip" data-filter="动画">动画改编</button>
+        </div>
+
+        <div class="grid-3" id="pickGrid">
+
+          <article class="card" data-tags="动画 古装">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/realaction-changye01/400/300" width="400" height="300" loading="lazy" alt="真人版短片《长夜将明》第 2 集封面剧照">
+              <span class="card-tag">动画改编</span>
+              <span class="card-hot">9.2 分</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-name">《长夜将明》第 2 集</h3>
+              <p class="card-desc">把原作第 17 话的夜战段落完整实拍，雨夜灯光与连续跟拍是最大看点，反派选角气质贴合度高。</p>
+              <div class="tag-row"><span class="tag">夜戏实拍</span><span class="tag">连续长镜头</span><span class="tag">系列连载</span></div>
+              <div class="card-foot"><span>更新于 11-24</span><span class="score">9.2</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="悬疑 都市">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/realaction-wuhao02/400/300" width="400" height="300" loading="lazy" alt="真人版短片《雾号》单人海报剧照">
+              <span class="card-tag">悬疑</span>
+              <span class="card-hot">8.9 分</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-name">《雾号》</h3>
+              <p class="card-desc">原创剧本，讲海边小镇一桩旧案重启。全片 22 分钟单场景完成，靠对白与镜头调度推进，几乎无配乐。</p>
+              <div class="tag-row"><span class="tag">原创剧本</span><span class="tag">单场景</span><span class="tag">冷色调</span></div>
+              <div class="card-foot"><span>更新于 11-19</span><span class="score">8.9</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="古装">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/realaction-shanhe03/400/300" width="400" height="300" loading="lazy" alt="真人版短片《山河故人·少年篇》上集剧照">
+              <span class="card-tag">古装</span>
+              <span class="card-hot">9.0 分</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-name">《山河故人·少年篇》上集</h3>
+              <p class="card-desc">武侠题材，实景拍摄于皖南古村。武打段落采用一镜到底设计，兵器与服化道考据较为扎实。</p>
+              <div class="tag-row"><span class="tag">武侠</span><span class="tag">实景拍摄</span><span class="tag">服化道</span></div>
+              <div class="card-foot"><span>更新于 11-22</span><span class="score">9.0</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="游戏 科幻">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/realaction-jixian04/400/300" width="400" height="300" loading="lazy" alt="真人版短片《极限协议》战斗场景剧照">
+              <span class="card-tag">游戏影视化</span>
+              <span class="card-hot">8.7 分</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-name">《极限协议》</h3>
+              <p class="card-desc">改编自战术射击游戏过场，重点复刻室内清场段落。动作指导来自专业武行，弹道与掩体走位讲究。</p>
+              <div class="tag-row"><span class="tag">战术动作</span><span class="tag">室内调度</span><span class="tag">武行参与</span></div>
+              <div class="card-foot"><span>更新于 11-16</span><span class="score">8.7</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="都市">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/realaction-qiyue05/400/300" width="400" height="300" loading="lazy" alt="真人版短片《七月未寄》都市情感剧照">
+              <span class="card-tag">都市情感</span>
+              <span class="card-hot">8.5 分</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-name">《七月未寄》</h3>
+              <p class="card-desc">讲两个合租青年在搬家前的最后三天。台词密度高，表演自然，适合判断真人短片的情绪调度水平。</p>
+              <div class="tag-row"><span class="tag">生活流</span><span class="tag">双人对手戏</span><span class="tag">原声收音</span></div>
+              <div class="card-foot"><span>更新于 11-11</span><span class="score">8.5</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="动画 悬疑">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/realaction-shisan06/400/300" width="400" height="300" loading="lazy" alt="真人版短片《第十三号档案》档案室场景剧照">
+              <span class="card-tag">动画改编</span>
+              <span class="card-hot">8.8 分</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-name">《第十三号档案》</h3>
+              <p class="card-desc">改编自推理番外篇，主线是档案室内的推理对峙。美术量在同体量作品中突出，道具细节经得起暂停。</p>
+              <div class="tag-row"><span class="tag">推理</span><span class="tag">美术道具</span><span class="tag">室内戏</span></div>
+              <div class="card-foot"><span>更新于 11-08</span><span class="score">8.8</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="科幻">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/realaction-guiyu07/400/300" width="400" height="300" loading="lazy" alt="真人版短片《归语者》科幻设定剧照">
+              <span class="card-tag">科幻设定</span>
+              <span class="card-hot">8.4 分</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-name">《归语者》</h3>
+              <p class="card-desc">低成本科幻，设定是记忆可被外包存储。视觉靠冷光与实景改造，不依赖大量特效，世界观交代克制。</p>
+              <div class="tag-row"><span class="tag">低成本科幻</span><span class="tag">冷光摄影</span><span class="tag">原创设定</span></div>
+              <div class="card-foot"><span>更新于 11-05</span><span class="score">8.4</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="古装 悬疑">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/realaction-yizhuang08/400/300" width="400" height="300" loading="lazy" alt="真人版短片《衣冠劫》古装悬疑剧照">
+              <span class="card-tag">古装悬疑</span>
+              <span class="card-hot">8.6 分</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-name">《衣冠劫》</h3>
+              <p class="card-desc">以一件失窃礼服串起宅院内的多方角力。表演偏舞台化，调度稳定，适合喜欢群像对手戏的观众。</p>
+              <div class="tag-row"><span class="tag">群像</span><span class="tag">宅院戏</span><span class="tag">舞台化表演</span></div>
+              <div class="card-foot"><span>更新于 11-02</span><span class="score">8.6</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="游戏 科幻">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/realaction-xingmen09/400/300" width="400" height="300" loading="lazy" alt="真人版短片《星门回声》太空舱场景剧照">
+              <span class="card-tag">游戏影视化</span>
+              <span class="card-hot">8.3 分</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-name">《星门回声》</h3>
+              <p class="card-desc">改编自太空探索游戏的开场章节。实景搭建太空舱，靠光影与声效营造压迫感，特效镜头数量克制。</p>
+              <div class="tag-row"><span class="tag">实景搭景</span><span class="tag">声效设计</span><span class="tag">开场改编</span></div>
+              <div class="card-foot"><span>更新于 10-29</span><span class="score">8.3</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="都市 悬疑">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/realaction-lingchen10/400/300" width="400" height="300" loading="lazy" alt="真人版短片《凌晨四点的便利店》便利店夜戏剧照">
+              <span class="card-tag">都市悬疑</span>
+              <span class="card-hot">8.2 分</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-name">《凌晨四点的便利店》</h3>
+              <p class="card-desc">单集 12 分钟，一夜之间发生三起互不相干的小事件，最后收束在同一条线索上，结构干净。</p>
+              <div class="tag-row"><span class="tag">短篇结构</span><span class="tag">夜戏</span><span class="tag">群像收束</span></div>
+              <div class="card-foot"><span>更新于 10-26</span><span class="score">8.2</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="动画 古装">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/realaction-baiyue11/400/300" width="400" height="300" loading="lazy" alt="真人版短片《白月光照旧城》古装剧照">
+              <span class="card-tag">动画改编</span>
+              <span class="card-hot">8.1 分</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-name">《白月光照旧城》</h3>
+              <p class="card-desc">改编自热门国漫的情感线，重在还原原作的光影氛围。服化道偏淡雅，配乐使用民乐重编。</p>
+              <div class="tag-row"><span class="tag">国漫改编</span><span class="tag">民乐配乐</span><span class="tag">情感线</span></div>
+              <div class="card-foot"><span>更新于 10-23</span><span class="score">8.1</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="都市 科幻">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/realaction-dianti12/400/300" width="400" height="300" loading="lazy" alt="真人版短片《电梯里的第七分钟》科幻剧照">
+              <span class="card-tag">科幻短片</span>
+              <span class="card-hot">8.0 分</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-name">《电梯里的第七分钟》</h3>
+              <p class="card-desc">闭环设定，主角每次乘电梯都会多出七分钟。全片在一部电梯内完成，是低成本高概念的代表。</p>
+              <div class="tag-row"><span class="tag">高概念</span><span class="tag">封闭空间</span><span class="tag">闭环结构</span></div>
+              <div class="card-foot"><span>更新于 10-20</span><span class="score">8.0</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3. 最新更新 -->
+      <section class="block" id="updates" aria-labelledby="h-updates">
+        <div class="block-head">
+          <div>
+            <h2 class="block-title" id="h-updates">最新更新与动态</h2>
+            <p class="block-sub">11 月 20 日至 25 日，站内真人版短片的条目变化</p>
+          </div>
+        </div>
+        <div class="update-list">
+          <div class="update-item">
+            <div class="update-time">今天 09:30</div>
+            <div class="update-main">
+              <div class="update-name">《长夜将明》第 3 集<em>新上线</em></div>
+              <div class="update-sum">夜战段落延续，新增两名配角，片尾留有第 4 集伏笔。</div>
+            </div>
+            <span class="update-type">剧集更新</span>
+          </div>
+          <div class="update-item">
+            <div class="update-time">昨天 21:10</div>
+            <div class="update-main">
+              <div class="update-name">《山河故人·少年篇》下集<em>定档</em></div>
+              <div class="update-sum">确定 11 月 29 日上线，主创将在评论区做同步答疑。</div>
+            </div>
+            <span class="update-type">定档信息</span>
+          </div>
+          <div class="update-item">
+            <div class="update-time">11 月 24 日</div>
+            <div class="update-main">
+              <div class="update-name">《雾号》<em>条目解封</em></div>
+              <div class="update-sum">此前因版权复核下架的版本恢复，新增 3 分钟幕后花絮。</div>
+            </div>
+            <span class="update-type">条目恢复</span>
+          </div>
+          <div class="update-item">
+            <div class="update-time">11 月 23 日</div>
+            <div class="update-main">
+              <div class="update-name">真人化改编创作营 第 6 期<em>开放报名</em></div>
+              <div class="update-sum">本期主题为打光与夜戏调度，限额 120 人，12 月 2 日开课。</div>
+            </div>
+            <span class="update-type">活动</span>
+          </div>
+          <div class="update-item">
+            <div class="update-time">11 月 22 日</div>
+            <div class="update-main">
+              <div class="update-name">《极限协议》<em>新增花絮</em></div>
+              <div class="update-sum">放出室内清场段落的动作设计分解，含武行排练画面。</div>
+            </div>
+            <span class="update-type">幕后</span>
+          </div>
+          <div class="update-item">
+            <div class="update-time">11 月 21 日</div>
+            <div class="update-main">
+              <div class="update-name">《第十三号档案》第 2 集<em>预告</em></div>
+              <div class="update-sum">预告片 48 秒，确认延续档案室场景，新增一名外部调查员。</div>
+            </div>
+            <span class="update-type">预告</span>
+          </div>
+          <div class="update-item">
+            <div class="update-time">11 月 20 日</div>
+            <div class="update-main">
+              <div class="update-name">《七月未寄》<em>字幕修正</em></div>
+              <div class="update-sum">修正第 4 分 12 秒处的字幕错位，画面未变动。</div>
+            </div>
+            <span class="update-type">修正</span>
+          </div>
+          <div class="update-item">
+            <div class="update-time">11 月 19 日</div>
+            <div class="update-main">
+              <div class="update-name">《归语者》<em>导演解说版</em></div>
+              <div class="update-sum">新增音轨版，逐场解释记忆外包设定的取舍。</div>
+            </div>
+            <span class="update-type">版本新增</span>
+          </div>
+          <div class="update-item">
+            <div class="update-time">11 月 18 日</div>
+            <div class="update-main">
+              <div class="update-name">《衣冠劫》<em>评分变动</em></div>
+              <div class="update-sum">观众评分由 8.4 升至 8.6，主要来自群像表演段落。</div>
+            </div>
+            <span class="update-type">口碑</span>
+          </div>
+          <div class="update-item">
+            <div class="update-time">11 月 17 日</div>
+            <div class="update-main">
+              <div class="update-name">《星门回声》<em>技术贴发布</em></div>
+              <div class="update-sum">主创发布太空舱搭景与声效设计的技术拆解长文。</div>
+            </div>
+            <span class="update-type">技术</span>
+          </div>
+          <div class="update-item">
+            <div class="update-time">11 月 16 日</div>
+            <div class="update-main">
+              <div class="update-name">《凌晨四点的便利店》<em>评论破万</em></div>
+              <div class="update-sum">单集评论数破万，讨论集中在三线收束的合理性。</div>
+            </div>
+            <span class="update-type">社区</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. 分类入口 -->
+      <section class="block" id="categories" aria-labelledby="h-categories">
+        <div class="block-head">
+          <div>
+            <h2 class="block-title" id="h-categories">按题材分类找片</h2>
+            <p class="block-sub">8 个常用类别，对应观众最常搜索的方向</p>
+          </div>
+        </div>
+        <div class="cat-grid">
+          <a class="cat-item" href="/#picks">
+            <h4>古装实拍</h4>
+            <p>武侠、宅院、朝堂，重服化道与实景</p>
+            <span class="cat-count">54 部在档</span>
+          </a>
+          <a class="cat-item" href="/#picks">
+            <h4>悬疑探案</h4>
+            <p>封闭空间、推理对峙、线索收束</p>
+            <span class="cat-count">61 部在档</span>
+          </a>
+          <a class="cat-item" href="/#picks">
+            <h4>都市情感</h4>
+            <p>生活流对白，看表演与情绪调度</p>
+            <span class="cat-count">73 部在档</span>
+          </a>
+          <a class="cat-item" href="/#picks">
+            <h4>科幻设定</h4>
+            <p>高概念低成本，重设定与视觉统一</p>
+            <span class="cat-count">38 部在档</span>
+          </a>
+          <a class="cat-item" href="/#picks">
+            <h4>游戏影视化</h4>
+            <p>战斗段落与过场动画的实拍转化</p>
+            <span class="cat-count">29 部在档</span>
+          </a>
+          <a class="cat-item" href="/#picks">
+            <h4>动画改编</h4>
+            <p>名场面还原，选角与质感是分水岭</p>
+            <span class="cat-count">47 部在档</span>
+          </a>
+          <a class="cat-item" href="/#deep">
+            <h4>翻拍对照</h4>
+            <p>同一原作的多个实拍版本横向比较</p>
+            <span class="cat-count">33 组对照</span>
+          </a>
+          <a class="cat-item" href="/#deep">
+            <h4>幕后制作</h4>
+            <p>灯光、动作、后期流程的技术拆解</p>
+            <span class="cat-count">42 篇拆解</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 5. 深度解析 -->
+      <section class="block" id="deep" aria-labelledby="h-deep">
+        <div class="block-head">
+          <div>
+            <h2 class="block-title" id="h-deep">真人化改编的四个判断维度</h2>
+            <p class="block-sub">为什么有的实拍片段能立住，有的十分钟就露怯</p>
+          </div>
+        </div>
+        <article class="article">
+          <h3>一、还原与再创作的边界</h3>
+          <p>
+            动画或游戏原作有一层天然的滤镜：夸张的镜头角度、非写实的光线、被拉长的动作节奏，在二维或三维里都成立，
+            换成真人就容易失真。判断一部<b>真人影视化改编</b>是否及格，第一件事不是看它像不像，而是看它有没有做减法。
+          </p>
+          <p>
+            做得好的团队会保留原作的情绪节点，但把呈现方式换成实拍逻辑。比如《长夜将明》第 2 集的夜战，
+            原作依赖高速切镜与特效拖影，实拍版本改用雨夜湿地面反光与手持跟拍，视觉压迫感来自环境而不是后期。
+            这类处理是"再创作"，不是"照抄"。
+          </p>
+          <p>
+            相反，一些作品把原作构图一比一复刻，却忽略了真人演员在真实焦距下的比例问题，结果画面干净但僵硬。
+            观众觉得"像在看 Cos 视频"，根源往往在这里。
+          </p>
+
+          <h3>二、选角与表演的适配度</h3>
+          <p>
+            动画改编的选角争议最多，但真正影响成片质量的不是"长得像不像"，而是三个更具体的维度：
+          </p>
+          <ul>
+            <li><b>体态与动作幅度</b>：原作角色常有大幅度的转身、挥击、跃起，演员能否在实拍中完成而不显笨重。</li>
+            <li><b>台词语速</b>：二维角色的台词节奏偏快，真人若照搬会显得赶，需要重新断句。</li>
+            <li><b>眼神与特写承受力</b>：实拍会大量使用近景，演员在近景下的情绪层次决定观众是否入戏。</li>
+          </ul>
+          <p>
+            《白月光照旧城》在这一点上做了取舍：它放弃了原作的高饱和色调，改用淡雅服化与自然光，
+            演员的表演也随之收敛。整体观感更接近文艺短片，与原作的爽感路线不同，但内部逻辑自洽。
+          </p>
+
+          <h3>三、动作设计与镜头连贯性</h3>
+          <p>
+            游戏影视化最容易被拿来比较的就是战斗段落。真人版能否成立，关键不在招式多花哨，而在镜头是否连贯。
+            《极限协议》的室内清场段落值得单独看，它用了三个连续跟拍镜头完成整段推进，
+            演员走位与摄影机路径是提前排练过的，掩体切换、换弹、转向都有明确的空间逻辑。
+          </p>
+          <div class="quote">
+            判断动作段落是否合格，一个简单方法：关掉声音看一遍。如果仅凭画面就能看懂谁在哪个位置、谁占了上风，
+            说明空间调度成立；如果必须靠音效和剪辑提示才能理解，说明镜头语言有缺口。
+          </div>
+          <p>
+            相反，一些短片把动作拆成大量短切，每 0.5 秒换一个机位，看似热闹，实际让观众失去空间感。
+            这种处理在二维动画里可以靠分镜弥补，在真人实拍里几乎无法掩盖。
+          </p>
+
+          <h3>四、美术、灯光与预算的匹配</h3>
+          <p>
+            真人短片预算有限，美术和灯光最容易暴露短板。可操作的判断顺序是：
+          </p>
+          <ol>
+            <li>先看场景数量。单场景作品更容易做深，《雾号》《电梯里的第七分钟》都属于这一类。</li>
+            <li>再看光源是否统一。夜戏里如果人物面部光与环境光方向矛盾，说明灯光设计不完整。</li>
+            <li>然后看道具细节。《第十三号档案》的档案室之所以可信，是因为抽屉标签、纸张折痕这些细节经得起暂停。</li>
+            <li>最后看后期调色是否统一。跨场景色温跳变是低成本作品最常见的瑕疵。</li>
+          </ol>
+          <p>
+            这四项不是评分标准，而是筛选工具。观众时间有限，用它们可以在前三分钟判断一部作品值不值得看完。
+            对创作者而言，这四项也是自查清单：预算不足时，减少场景、统一光源、把细节做在一两个关键道具上，比铺开摊子更有效。
+          </p>
+        </article>
+      </section>
+
+      <!-- 6. 观看指南 -->
+      <section class="block" id="guide" aria-labelledby="h-guide">
+        <div class="block-head">
+          <div>
+            <h2 class="block-title" id="h-guide">从哪一部开始看</h2>
+            <p class="block-sub">按观看目的分三条路径，不必从最热的那部入手</p>
+          </div>
+        </div>
+        <div class="guide-row">
+          <div class="guide-card" data-step="01">
+            <h4>先建立质感基准</h4>
+            <p>第一次接触真人版短片，建议先看《长夜将明》第 2 集与《山河故人·少年篇》上集。前者代表夜戏与动作的当前上限，后者代表古装实景的服化道水准。看完这两部，你对"完成度高"会有具体参照。</p>
+          </div>
+          <div class="guide-card" data-step="02">
+            <h4>再按题材分流</h4>
+            <p>喜欢推理与对峙，走《雾号》《第十三号档案》；喜欢生活流对白，走《七月未寄》《凌晨四点的便利店》；想看高概念，走《归语者》《电梯里的第七分钟》。同一题材连看两三部，差异会比单看一部更明显。</p>
+          </div>
+          <div class="guide-card" data-step="03">
+            <h4>最后看翻拍对照</h4>
+            <p>同一原作常有多个实拍版本。把两版并排看，重点比较三处：名场面的镜头选择、选角的气质差异、配乐与音效的使用密度。对照看比单看更容易理解改编的取舍逻辑。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. FAQ -->
+      <section class="block" id="faq" aria-labelledby="h-faq">
+        <div class="block-head">
+          <div>
+            <h2 class="block-title" id="h-faq">常见问题</h2>
+            <p class="block-sub">关于真人版短片的更新、区分与选择</p>
+          </div>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>真人版短片一般多久更新一集？</summary>
+            <div class="ans">不固定。系列化作品常见节奏是两到四周一集，制作周期长的会拉到一个半月，比如《长夜将明》第 2 集到第 3 集间隔了 19 天。单集完结的作品没有更新概念，直接看正片即可。追更时建议关注条目页的定档信息，比看首页推荐更准。</div>
+          </details>
+          <details>
+            <summary>动画改编和游戏影视化，判断标准有什么区别？</summary>
+            <div class="ans">动画改编看的是"情绪还原"，重点在选角气质、名场面的镜头替换是否合理；游戏影视化看的是"空间逻辑"，重点在动作段落的镜头连贯性与走位是否成立。前者允许大量风格化处理，后者更依赖实拍的物理可信度。用同一套标准评价两类作品容易误判。</div>
+          </details>
+          <details>
+            <summary>第一次看真人版短片，从哪一部开始比较好？</summary>
+            <div class="ans">如果只想看一部试试，选《雾号》。它 22 分钟单场景完成，不依赖原作知识，靠对白和调度推进，能直接体现真人短片的核心能力。如果你更偏好古装或动作，改看《山河故人·少年篇》上集，实景与武打段落的信息量更密。</div>
+          </details>
+          <details>
+            <summary>为什么同一段原作，不同团队的实拍版本差距很大？</summary>
+            <div class="ans">差距主要来自三处：一是镜头替换策略，照搬原作构图还是重新设计机位；二是选角与表演调性，收着演还是放大演；三是预算分配，钱花在服化道、灯光还是后期。三项选择不同，成片气质会完全不同，这也是翻拍对照值得看的原因。</div>
+          </details>
+          <details>
+            <summary>真人版短片的评分通常看哪些方面？</summary>
+            <div class="ans">站内评分主要综合完成度、表演、动作与镜头、美术与灯光四项。完成度指故事是否讲完整，表演指近景下的情绪层次，动作与镜头看空间连贯性，美术与灯光看场景与光源是否统一。评分只是筛选参考，具体差异还是要看条目里的看点描述。</div>
+          </details>
+          <details>
+            <summary>低成本作品值得看吗，怎么判断？</summary>
+            <div class="ans">值得，但要换判断方式。低成本作品的优势通常在剧本和封闭空间调度，比如《电梯里的第七分钟》全片在一部电梯内完成。判断时先看场景数量是否克制、光源是否统一，再看台词是否承担了主要叙事功能。如果这三点成立，低成本反而会变成风格。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8. 用户评论 -->
+      <section class="block" id="comments" aria-labelledby="h-comments">
+        <div class="block-head">
+          <div>
+            <h2 class="block-title" id="h-comments">观众在聊什么</h2>
+            <p class="block-sub">16 条来自条目页的真实讨论摘录</p>
+          </div>
+        </div>
+        <div class="comment-grid">
+          <div class="comment">
+            <div class="comment-head"><span class="avatar" style="background:#fb7299">林</span><span class="comment-nick">林间有雾</span><span class="comment-time">今天 10:12</span></div>
+            《长夜将明》第 3 集夜戏的雨是真的还是做的？地面反光太自然了，跟第 2 集比又上了一档。
+          </div>
+          <div class="comment">
+            <div class="comment-head"><span class="avatar" style="background:#4cc3ff">陈</span><span class="comment-nick">陈九斤</span><span class="comment-time">今天 08:47</span></div>
+            《雾号》解封后又看了一遍，单场景 22 分钟完全不闷，台词写得很克制。<em>推荐给不喜欢特效的。</em>
+          </div>
+          <div class="comment">
+            <div class="comment-head"><span class="avatar" style="background:#ffc94d">周</span><span class="comment-nick">周末补片计划</span><span class="comment-time">昨天 22:30</span></div>
+            山河故人上集的武打一镜到底确实惊艳，但中间有一处换手动作略卡，可能是剪辑点。整体还是今年古装实拍里最好的。
+          </div>
+          <div class="comment">
+            <div class="comment-head"><span class="avatar" style="background:#57d9a3">阿</span><span class="comment-nick">阿澈不吃香菜</span><span class="comment-time">昨天 20:05</span></div>
+            极限协议那段室内清场我关了声音看，居然完全能看懂走位，这个水平在站内不多见。
+          </div>
+          <div class="comment">
+            <div class="comment-head"><span class="avatar" style="background:#c14bff">苏</span><span class="comment-nick">苏木不是树</span><span class="comment-time">11-24 19:18</span></div>
+            七月未寄的表演很自然，但结尾收得有点快，感觉还能再给两分钟。中性评价，不算缺点。
+          </div>
+          <div class="comment">
+            <div class="comment-head"><span class="avatar" style="background:#fb7299">夜</span><span class="comment-nick">夜航船不靠岸</span><span class="comment-time">11-24 15:42</span></div>
+            第十三号档案的道具真的可以暂停看，抽屉标签都是手写的，这种细节太加分。
+          </div>
+          <div class="comment">
+            <div class="comment-head"><span class="avatar" style="background:#4cc3ff">沈</span><span class="comment-nick">沈三白</span><span class="comment-time">11-23 21:56</span></div>
+            归语者的设定有意思，但记忆外包的逻辑没讲透，看完还有点糊。可能是我没看懂。
+          </div>
+          <div class="comment">
+            <div class="comment-head"><span class="avatar" style="background:#ffc94d">大</span><span class="comment-nick">大雾四起</span><span class="comment-time">11-23 14:20</span></div>
+            衣冠劫的表演偏舞台化，一开始不太适应，看到中段反而觉得和宅院戏很搭，群像调度是亮点。
+          </div>
+          <div class="comment">
+            <div class="comment-head"><span class="avatar" style="background:#57d9a3">陆</span><span class="comment-nick">陆小满</span><span class="comment-time">11-22 23:11</span></div>
+            星门回声的声效做得比画面好，太空舱那段戴耳机看体验完全不同，建议戴耳机。
+          </div>
+          <div class="comment">
+            <div class="comment-head"><span class="avatar" style="background:#c14bff">顾</span><span class="comment-nick">顾言午</span><span class="comment-time">11-22 11:03</span></div>
+            凌晨四点的便利店三线收束处理得干净，但第二条线的人物动机有点弱，重看才理顺。
+          </div>
+          <div class="comment">
+            <div class="comment-head"><span class="avatar" style="background:#fb7299">姜</span><span class="comment-nick">姜饼人历险记</span><span class="comment-time">11-21 18:40</span></div>
+            白月光照旧城的色调很舒服，跟原作差别挺大，但我觉得这个方向更耐看。配乐重编得不错。
+          </div>
+          <div class="comment">
+            <div class="comment-head"><span class="avatar" style="background:#4cc3ff">白</span><span class="comment-nick">白露未晞</span><span class="comment-time">11-21 09:22</span></div>
+            电梯里的第七分钟是我今年看过最省钱的科幻，全靠剧本和表演撑住，值得学习。
+          </div>
+          <div class="comment">
+            <div class="comment-head"><span class="avatar" style="background:#ffc94d">秦</span><span class="comment-nick">秦岭以北</span><span class="comment-time">11-20 20:15</span></div>
+            想问下有没有类似雾号这种单场景的推荐？看了三遍了，想找同类型。
+          </div>
+          <div class="comment">
+            <div class="comment-head"><span class="avatar" style="background:#57d9a3">何</span><span class="comment-nick">何似在人间</span><span class="comment-time">11-20 13:08</span></div>
+            山河故人下集定档 29 号，蹲一个。希望武打保持上集水准，别加太多慢镜头。
+          </div>
+          <div class="comment">
+            <div class="comment-head"><span class="avatar" style="background:#c14bff">温</span><span class="comment-nick">温酒不煮茶</span><span class="comment-time">11-19 22:44</span></div>
+            极限协议的花絮比正片还好看，动作分解那段建议所有拍动作的团队都看看。
+          </div>
+          <div class="comment">
+            <div class="comment-head"><span class="avatar" style="background:#fb7299">许</span><span class="comment-nick">许一川</span><span class="comment-time">11-19 16:30</span></div>
+            长夜将明第 2 集的反派选角确实到位，气质压得住。第 3 集新加的两个配角还有待观察。
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. 相关资讯 -->
+      <section class="block" id="news" aria-labelledby="h-news">
+        <div class="block-head">
+          <div>
+            <h2 class="block-title" id="h-news">相关资讯</h2>
+            <p class="block-sub">近一个月的条目上线、规则调整与社区焦点</p>
+          </div>
+        </div>
+        <div class="grid-2">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/realaction-news01/600/400" width="600" height="400" loading="lazy" alt="真人化改编创作营第六期海报">
+            <div class="news-body">
+              <h3 class="news-title">真人化改编创作营第 6 期开放报名，主题锁定夜戏打光</h3>
+              <div class="news-date">2026-11-23</div>
+              <p class="news-sum">限额 120 人，12 月 2 日开课，课程含雨夜实拍与低照度跟焦两个模块。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/realaction-news02/600/400" width="600" height="400" loading="lazy" alt="长夜将明第三集上线公告配图">
+            <div class="news-body">
+              <h3 class="news-title">《长夜将明》第 3 集上线，夜战段落延长至 9 分钟</h3>
+              <div class="news-date">2026-11-25</div>
+              <p class="news-sum">本集新增两名配角，片尾留有第 4 集伏笔，导演在评论区同步答疑。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/realaction-news03/600/400" width="600" height="400" loading="lazy" alt="雾号条目恢复公告配图">
+            <div class="news-body">
+              <h3 class="news-title">《雾号》版权复核结束，条目恢复并追加幕后花絮</h3>
+              <div class="news-date">2026-11-24</div>
+              <p class="news-sum">恢复版本新增 3 分钟花絮，含单场景调度的机位布置说明。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/realaction-news04/600/400" width="600" height="400" loading="lazy" alt="游戏影视化动作设计讨论配图">
+            <div class="news-body">
+              <h3 class="news-title">游戏影视化讨论升温，动作连贯性成为社区主要评判点</h3>
+              <div class="news-date">2026-11-18</div>
+              <p class="news-sum">多个技术贴围绕"关声看片"方法展开，武行参与度被反复提及。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/realaction-news05/600/400" width="600" height="400" loading="lazy" alt="山河故人少年篇下集定档配图">
+            <div class="news-body">
+              <h3 class="news-title">《山河故人·少年篇》下集定档 11 月 29 日</h3>
+              <div class="news-date">2026-11-24</div>
+              <p class="news-sum">主创将在上线当晚做同步答疑，重点回应武打一镜到底的拍摄方式。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/realaction-news06/600/400" width="600" height="400" loading="lazy" alt="动画改编选角标准讨论配图">
+            <div class="news-body">
+              <h3 class="news-title">动画改编选角标准引讨论，体态与台词语速被列为首要项</h3>
+              <div class="news-date">2026-11-15</div>
+              <p class="news-sum">一批创作者在评论区列出各自选角清单，近景承受力成为共识指标。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10. 相关推荐 -->
+      <section class="block" id="related" aria-labelledby="h-related">
+        <div class="block-head">
+          <div>
+            <h2 class="block-title" id="h-related">延伸方向</h2>
+            <p class="block-sub">看完精选之后可以继续深入的 8 个方向</p>
+          </div>
+        </div>
+        <div class="reco-tags">
+          <a class="reco-tag" href="/#deep">封闭空间短片 <span>21 部</span></a>
+          <a class="reco-tag" href="/#deep">武侠一镜到底 <span>9 部</span></a>
+          <a class="reco-tag" href="/#categories">国漫改编对照 <span>17 组</span></a>
+          <a class="reco-tag" href="/#categories">战术射击实拍 <span>11 部</span></a>
+          <a class="reco-tag" href="/#deep">低照度夜戏打光 <span>技术贴</span></a>
+          <a class="reco-tag" href="/#comments">素人演员短片 <span>26 部</span></a>
+          <a class="reco-tag" href="/#guide">单集完结作品 <span>推荐清单</span></a>
+          <a class="reco-tag" href="/#deep">翻拍同一原作的多个版本 <span>33 组</span></a>
+        </div>
+      </section>
+
+      <!-- 11. 补充板块：时间线 + 可信度分层 -->
+      <section class="block" id="timeline" aria-labelledby="h-timeline">
+        <div class="block-head">
+          <div>
+            <h2 class="block-title" id="h-timeline">真人版短片的近半年节点</h2>
+            <p class="block-sub">从制作规格抬升到系列化连载的关键变化</p>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-date">2026-11-25</div>
+              <div class="tl-name">《长夜将明》第 3 集上线</div>
+              <div class="tl-desc">夜战段落延长至 9 分钟，系列化连载节奏稳定在两到四周一集。</div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-date">2026-11-22</div>
+              <div class="tl-name">《山河故人·少年篇》上集</div>
+              <div class="tl-desc">古装实景加一镜到底武打，服化道考据成为讨论焦点。</div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-date">2026-11-16</div>
+              <div class="tl-name">《极限协议》上线</div>
+              <div class="tl-desc">武行参与动作设计，室内清场段落被当作空间调度范例。</div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-date">2026-10-29</div>
+              <div class="tl-name">《星门回声》发布</div>
+              <div class="tl-desc">实景搭建太空舱，声效设计优先于特效镜头。</div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-date">2026-09-20</div>
+              <div class="tl-name">夜戏打光技术贴集中出现</div>
+              <div class="tl-desc">多支团队公开低照度拍摄参数，推动整体画面规格抬升。</div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-date">2026-07-08</div>
+              <div class="tl-name">翻拍对照条目成形</div>
+              <div class="tl-desc">同一原作的多个实拍版本开始被并排比较，形成固定讨论方式。</div>
+            </div>
+          </div>
+
+          <div class="layer-grid" style="grid-template-columns:1fr">
+            <div class="layer layer-a">
+              <h4>第一层 · 系列化连载</h4>
+              <p>有固定更新节奏、分集结构完整、幕后同步公开。代表：《长夜将明》《山河故人·少年篇》。适合作观看基准。</p>
+            </div>
+            <div class="layer layer-b">
+              <h4>第二层 · 单集高完成度</h4>
+              <p>单集完结，制作规格接近连载水准，但无后续。代表：《雾号》《极限协议》《第十三号档案》。适合按题材挑选。</p>
+            </div>
+            <div class="layer layer-c">
+              <h4>第三层 · 实验与低成本</h4>
+              <p>高概念或封闭空间尝试，制作条件有限但方向明确。代表：《归语者》《电梯里的第七分钟》。适合看设定与剧本。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div><!-- /main-col -->
+
+    <!-- 右辅助栏 -->
+    <aside class="side-right" aria-label="辅助信息">
+      <div class="side-panel" style="margin-bottom:16px">
+        <div class="side-title">本周热度榜</div>
+        <ol>
+          <li class="rank-item">
+            <span class="rank-no">1</span>
+            <span class="rank-body"><span class="rank-name">《长夜将明》第 3 集</span><span class="rank-meta">9.2 分 · 今日 09:30 更新</span></span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-no">2</span>
+            <span class="rank-body"><span class="rank-name">《山河故人·少年篇》上集</span><span class="rank-meta">9.0 分 · 下集定档 11-29</span></span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-no">3</span>
+            <span class="rank-body"><span class="rank-name">《雾号》</span><span class="rank-meta">8.9 分 · 11-24 恢复</span></span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-no">4</span>
+            <span class="rank-body"><span class="rank-name">《第十三号档案》</span><span class="rank-meta">8.8 分 · 第 2 集预告</span></span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-no">5</span>
+            <span class="rank-body"><span class="rank-name">《极限协议》</span><span class="rank-meta">8.7 分 · 花絮新增</span></span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-no">6</span>
+            <span class="rank-body"><span class="rank-name">《衣冠劫》</span><span class="rank-meta">8.6 分 · 评分上升</span></span>
+          </li>
+        </ol>
+        <p class="mini-note">热度按条目页播放、收藏与评论综合排序，每周一更新。</p>
+      </div>
+
+      <div class="side-panel">
+        <div class="side-title">条目口径</div>
+        <p style="font-size:12px;color:var(--text-3);line-height:1.75">
+          收录标准为真人出演、有明确分镜与后期流程、单集时长 8 分钟以上的影视化短片。
+          Cos 向短视频、纯花絮与预告不计入在档数量。
+        </p>
+        <p class="mini-note">条目信息以创作者公开内容为准，评分由观众综合评定。</p>
+      </div>
+    </aside>
+
+  </div><!-- /layout -->
+</div><!-- /container -->
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true" style="width:32px;height:32px;border-radius:9px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#1a0a12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:19px;height:19px">
+              <rect x="2.5" y="5" width="19" height="14" rx="3.4"/>
+              <path d="M2.8 9.4h18.4"/>
+              <circle cx="8" cy="14.4" r="2" fill="#1a0a12" stroke="none"/>
+              <circle cx="16" cy="14.4" r="2" fill="#1a0a12" stroke="none"/>
+            </svg>
+          </span>
+          <span class="brand-text" style="font-size:15px">b站大片真人版</span>
+        </div>
+        <p class="footer-desc">真人影视化改编的条目库与创作观察站，收录站内 UP 主自制短片，按题材、制作规格与更新节奏归档。</p>
+      </div>
+      <div class="footer-col">
+        <h4>找片</h4>
+        <a href="/#picks">精选短片</a>
+        <a href="/#updates">最新更新</a>
+        <a href="/#categories">题材分类</a>
+        <a href="/#related">延伸方向</a>
+      </div>
+      <div class="footer-col">
+        <h4>看门道</h4>
+        <a href="/#deep">改编判断维度</a>
+        <a href="/#guide">观看顺序指南</a>
+        <a href="/#timeline">近半年节点</a>
+        <a href="/#faq">常见问题</a>
+      </div>
+      <div class="footer-col">
+        <h4>社区</h4>
+        <a href="/#comments">观众评论</a>
+        <a href="/#news">相关资讯</a>
+        <a href="/#timeline">可信度分层</a>
+        <a href="/#hero">回到顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 b站大片真人版 · 条目信息整理与创作观察，非官方平台，作品版权归各创作者所有。</span>
+      <span>页面数据与评分为社区示例，条目收录标准见右侧口径说明。</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  if (toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    nav.addEventListener('click', function(e){
+      if (e.target.tagName === 'A' && window.innerWidth <= 1024){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* 分类筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#pickGrid .card'));
+  var empty = document.getElementById('emptyState');
+  var emptyTerm = document.getElementById('emptyTerm');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase() + ' ' + tags;
+      var okFilter = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okFilter && okKw;
+      card.style.display = show ? '' : 'none';
+      if (show) shown++;
+    });
+    if (empty){
+      if (shown === 0){
+        empty.style.display = 'block';
+        if (emptyTerm) emptyTerm.textContent = kw || activeFilter;
+      } else {
+        empty.style.display = 'none';
+      }
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter') || 'all';
+      applyFilter();
+    });
+  });
+
+  /* 搜索 */
+  var searchInput = document.getElementById('siteSearch');
+  if (searchInput){
+    var timer = null;
+    searchInput.addEventListener('input', function(){
+      clearTimeout(timer);
+      timer = setTimeout(function(){
+        applyFilter();
+        if (searchInput.value.trim() && document.getElementById('picks')){
+          var box = document.getElementById('picks').getBoundingClientRect();
+          if (box.top > window.innerHeight * 0.6 || box.bottom < 0){
+            document.getElementById('picks').scrollIntoView({behavior:'smooth', block:'start'});
+          }
+        }
+      }, 180);
+    });
+  }
+})();
+</script>
+</body>
+                                                                                             </html>
